@@ -1,0 +1,4 @@
+# Project requirements for Evolution of Todo — Phase 1
+# Python 3.13+ project with no external dependencies for core functionality
+# Testing framework
+pytest>=8.0.0

@@ -1,55 +1,111 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report:
+- Version change: 1.0.0 → 1.0.1
+- Modified principles: Incremental Evolution → Deterministic Evolution, Agentic Correctness → AI-Native Architecture, Cloud-Native Parity → Infrastructure as Truth
+- Added sections: AI Chatbot Rules, Todo Feature Progression Rules, Constraints section
+- Templates requiring updates: ⚠ pending review of .specify/templates/plan-template.md, .specify/templates/spec-template.md, .specify/templates/tasks-template.md
+- Follow-up TODOs: None
+-->
+# Evolution of Todo — Spec-Driven, Agentic AI Todo System Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### Spec-Driven Development First
+All functionality must originate from a written spec. No implementation may exist without an approved spec.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### Zero Manual Coding
+Human-written code is forbidden. All code must be generated exclusively by Claude Code from refined specs.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### Deterministic Evolution
+Each phase must build strictly on the artifacts of the previous phase. No backward edits or undocumented changes are allowed.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### AI-Native Architecture
+Conversational task management is a first-class feature, not an add-on.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### Infrastructure as Truth
+Deployment artifacts define the runtime reality of the system.
 
-### [PRINCIPLE_6_NAME]
+## Development Standards
 
+- Every phase MUST contain:
+  - A Markdown Constitution (this file governs all phases)
+  - One or more Markdown Specs per feature
+  - A generated implementation produced only via Claude Code
+- Specs must be:
+  - Explicit (no ambiguous language)
+  - Testable (inputs, outputs, edge cases defined)
+  - Incremental (only new behavior per phase)
+- Specs must be refined iteratively until Claude Code output matches intent.
 
-[PRINCIPLE__DESCRIPTION]
+## Phase Constraints
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+- Phase I–V must be implemented sequentially.
+- No feature may appear before its designated phase.
+- Feature scope per phase:
+  - Phase I–II: Core and Intermediate Todo features
+  - Phase III–V: Intelligent features + conversational AI
+- Phases III, IV, V MUST include:
+  - Natural-language task management
+  - OpenAI Chatkit
+  - OpenAI Agents SDK
+  - Official MCP SDK
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+## AI Chatbot Rules
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+- The chatbot must:
+  - Understand natural language task commands
+  - Mutate the Todo state (create, update, delete, reschedule)
+  - Reflect changes deterministically in persisted storage
+- No hardcoded command parsing is allowed.
+- All behavior must be mediated through agent reasoning.
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+## Deployment & Infrastructure Standards
+
+- Phase IV:
+  - Local Kubernetes deployment using Minikube
+- Phase V:
+  - Cloud deployment using DigitalOcean Kubernetes (DOKS)
+- Kubernetes manifests must be generated from specs.
+- Local and cloud deployments must be functionally equivalent.
+
+## Todo Feature Progression Rules
+
+- Basic Level (Phase I):
+  - Add Task
+  - Delete Task
+  - Update Task
+  - View Task List
+  - Mark as Complete
+- Intermediate Level (Phase II):
+  - Priorities
+  - Tags / Categories
+  - Search & Filter
+  - Sorting
+- Advanced Level (Phase III+):
+  - Recurring Tasks
+  - Due Dates
+  - Time Reminders
+  - AI-mediated scheduling and rescheduling
+
+## Constraints
+
+- Manual code edits: PROHIBITED
+- Skipping phases: PROHIBITED
+- Mixing specs and implementation: PROHIBITED
+- Undocumented behavior: PROHIBITED
+- Non-agentic AI logic in later phases: PROHIBITED
+
+## Success Criteria
+
+- All five phases fully implemented
+- Every feature traceable to a spec
+- All code generated by Claude Code
+- AI chatbot correctly manages todos via natural language
+- Successful local and cloud Kubernetes deployments
+- No violations of spec-driven constraints detected
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+All implementations must comply with these constitutional principles. Any deviation requires explicit amendment to this constitution with proper justification and approval process. All team members are responsible for ensuring adherence to these principles during development, review, and deployment processes.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.1 | **Ratified**: 2025-12-29 | **Last Amended**: 2025-12-30
